@@ -1,0 +1,18 @@
+{
+ "schema": "cain42.evidence.repo.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "bundles": [
+  "e129-rsi-2026-11-21",
+  "e130-rsi-2026-11-21",
+  "e131-rsi-2026-11-21",
+  "e132-rsi-2026-11-21",
+  "e135-real-tier12-2026-12-01",
+  "e135-rsi-2026-11-21",
+  "e136-rsi-2026-11-21",
+  "e145-mass-scale-research-2026-11-22",
+  "e146-rsi-acceptance-fix-2026-11-22",
+  "e147-diagnosing-proposer-2026-11-22",
+  "e149-replication-2026-11-22"
+ ],
+ "withheld_secret_scan": []
+}
